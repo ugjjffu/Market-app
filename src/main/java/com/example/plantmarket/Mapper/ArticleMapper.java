@@ -1,0 +1,8 @@
+package com.example.plantmarket.Mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.example.plantmarket.Entities.Article;
+import com.example.plantmarket.Entities.ArticleImages;
+
+public interface ArticleMapper extends BaseMapper<Article> {
+}
